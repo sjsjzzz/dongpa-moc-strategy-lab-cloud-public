@@ -1,0 +1,22 @@
+# Dongpa Strategy Backtester Requirements
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Data fetching
+yfinance>=0.2.36
+
+# Web dashboard
+streamlit>=1.30.0
+
+# Visualization
+plotly>=5.18.0
+
+# Excel support
+openpyxl>=3.1.0
+xlsxwriter>=3.1.0
+
+# Date handling
+python-dateutil>=2.8.2
